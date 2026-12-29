@@ -1,7 +1,7 @@
 # Xgo AI 3.8 Plus — Premium AI Assistant Starter
 
 **By Joel Garland — Xgo AI**
-**Price: US$99, one-off. Version 1.0.0.**
+**Price: US$99, subscription. Version 1.0.0.**
 **Included:** `garland-38-plus.py` + `README.md` + `API.md` + `GEMINI.md` + `config.example.json`
 
 ## What it is
@@ -76,7 +76,7 @@ python3 garland-38-plus.py --gemini --message "explain this simply"
   64K-token output, multimodal text / image / audio / video input.
 - Quad mode, file summarising, temperature and history controls in one file.
 - Clean, readable, standard-library Python (plus `requests` only).
-- One-off price, no subscription. The buyer keeps the files.
+- One-off price, subscription only. The buyer keeps the files.
 
 ## Honest limits
 
@@ -116,3 +116,12 @@ python3 garland-38-plus.py --gemini --message "explain this simply"
 - How to use: follow this README's setup steps on your own machine; keep credentials in your own config, never commit secrets.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
