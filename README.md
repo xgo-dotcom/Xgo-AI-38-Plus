@@ -76,7 +76,7 @@ python3 garland-38-plus.py --gemini --message "explain this simply"
   64K-token output, multimodal text / image / audio / video input.
 - Quad mode, file summarising, temperature and history controls in one file.
 - Clean, readable, standard-library Python (plus `requests` only).
-- One-off price, subscription only. The buyer keeps the files.
+- Subscription only — no one-off purchase.
 
 ## Honest limits
 
@@ -125,3 +125,20 @@ python3 garland-38-plus.py --gemini --message "explain this simply"
 - Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
 - PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
 
+
+## Files (20 top-level entries)
+
+`.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `__pycache__` · `API.md` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODE_OF_CONDUCT.md` · `CODEOWNERS` · `config.example.json` · `CONTRIBUTING.md` · `garland-38-plus.py` · `GEMINI.md` · `LICENSE` · `PRIVACY.md` · `README.md` · `SECURITY.md` · `SUPPORT.md` · `test.js`
+
+The app/demo files are the starting point; the support, privacy, security, licence, changelog and GitHub permission files explain the honest demo/starter limits and how to get help. Ask first / pull request only / only moelzy merges; never send passwords, card details or one-time codes. Where a subscription is shown, pay only through the official Stripe checkout link in this README (PayPal only once the owner confirms it is live).
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+See `PRIVACY.md` for what stays on your device, the external checkout/link rules, and the honest demo/starter limits (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo AI 38 Plus uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `the package picture pack`. Image: AI-generated realistic picture — not a photograph. Honest limits: Offline demo mode (default) — canned replies, no key, no network.
